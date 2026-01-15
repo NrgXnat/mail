@@ -13,7 +13,7 @@
 	<parent>
         <groupId>org.nrg</groupId>
         <artifactId>parent</artifactId>
-        <version>1.9.4-SNAPSHOT</version>
+        <version>1.10.0-RC-SNAPSHOT</version>
 	</parent>
 
 	<artifactId>mail</artifactId>
@@ -43,6 +43,9 @@
 		<name>Neuroinformatics Research Group</name>
 		<url>https://nrg.wustl.edu</url>
 	</organization>
+    <properties>
+        <maven.compiler.release>21</maven.compiler.release>
+    </properties>
 
 	<dependencies>
 		<dependency>
@@ -94,7 +97,7 @@
 		</dependency>
 		<dependency>
 			<groupId>org.mockito</groupId>
-			<artifactId>mockito-all</artifactId>
+			<artifactId>mockito-core</artifactId>
 			<scope>test</scope>
 		</dependency>
 		<dependency>
